@@ -410,24 +410,24 @@ body {
     .navbar {
         padding: 15px 20px;
     }
-    
+
     .hero-content {
         width: 60%;
         padding: 0 20px;
     }
-    
+
     .hero-title {
         font-size: 2.5rem;
     }
-    
+
     .hero-description {
         font-size: 1rem;
     }
-    
+
     .content-row {
         padding: 0 20px;
     }
-    
+
     .movie-card {
         min-width: 250px;
         height: 140px;
@@ -439,30 +439,30 @@ body {
         width: 90%;
         top: 25%;
     }
-    
+
     .hero-title {
         font-size: 1.8rem;
     }
-    
+
     .hero-description {
         font-size: 0.9rem;
     }
-    
+
     .hero-buttons {
         flex-direction: column;
         gap: 10px;
     }
-    
+
     .hero-buttons .btn {
         width: 100%;
         justify-content: center;
     }
-    
+
     .movie-card {
         min-width: 200px;
         height: 110px;
     }
-    
+
     .footer {
         padding: 30px 20px;
     }
