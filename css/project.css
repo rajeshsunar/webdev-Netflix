@@ -186,7 +186,7 @@ body {
 
 .movie-card:hover {
     transform: scale(1.05);
-    z-index: 5;
+    z-index: 10;
 }
 
 .movie-card img {
